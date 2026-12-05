@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 380" width="1300" height="380">
+  <defs>
+    <linearGradient id="cuerpo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#5b21b6"/>
+    </linearGradient>
+    <linearGradient id="control" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Brillos decorativos -->
+  <g fill="#60a5fa">
+    <path d="M110 70 l6 16 16 6 -16 6 -6 16 -6 -16 -16 -6 16 -6z"/>
+    <path d="M1185 60 l5 13 13 5 -13 5 -5 13 -5 -13 -13 -5 13 -5z"/>
+  </g>
+  <g fill="#a78bfa">
+    <circle cx="1235" cy="140" r="6"/>
+    <circle cx="70" cy="170" r="6"/>
+  </g>
+
+  <!-- Palabra "Learn" (a la izquierda del búho) -->
+  <text x="445" y="300" text-anchor="end"
+        font-family="'Trebuchet MS','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif"
+        font-size="118" font-weight="900" letter-spacing="1"
+        stroke="#ffffff" stroke-width="8" stroke-linejoin="round" paint-order="stroke"
+        fill="#7c3aed">Learn</text>
+
+  <!-- Palabra "Playing" (a la derecha del búho) -->
+  <text x="735" y="300" text-anchor="start"
+        font-family="'Trebuchet MS','Arial Rounded MT Bold','Segoe UI',Arial,sans-serif"
+        font-size="118" font-weight="900" letter-spacing="1"
+        stroke="#ffffff" stroke-width="8" stroke-linejoin="round" paint-order="stroke"
+        fill="#2563eb">Playing</text>
+
+  <!-- Búho en el centro, parado sobre la línea del texto -->
+  <g transform="translate(290,-17)">
+    <!-- Orejitas -->
+    <path d="M212 112 L200 52 L262 88 Z" fill="#5b21b6" stroke="#3b0f8c" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M388 112 L400 52 L338 88 Z" fill="#5b21b6" stroke="#3b0f8c" stroke-width="4" stroke-linejoin="round"/>
+
+    <!-- Cuerpo -->
+    <ellipse cx="300" cy="190" rx="108" ry="116" fill="url(#cuerpo)" stroke="#3b0f8c" stroke-width="5"/>
+
+    <!-- Alas -->
+    <ellipse cx="200" cy="215" rx="28" ry="62" transform="rotate(14 200 215)" fill="#6d28d9" stroke="#3b0f8c" stroke-width="4"/>
+    <ellipse cx="400" cy="215" rx="28" ry="62" transform="rotate(-14 400 215)" fill="#6d28d9" stroke="#3b0f8c" stroke-width="4"/>
+
+    <!-- Pancita -->
+    <ellipse cx="300" cy="218" rx="68" ry="80" fill="#ddd6fe"/>
+    <g fill="none" stroke="#a78bfa" stroke-width="4" stroke-linecap="round">
+      <path d="M270 190 q8 8 16 0"/>
+      <path d="M314 190 q8 8 16 0"/>
+    </g>
+
+    <!-- Ojos -->
+    <circle cx="258" cy="140" r="45" fill="#60a5fa" stroke="#3b0f8c" stroke-width="4"/>
+    <circle cx="342" cy="140" r="45" fill="#60a5fa" stroke="#3b0f8c" stroke-width="4"/>
+    <circle cx="258" cy="140" r="36" fill="#ffffff"/>
+    <circle cx="342" cy="140" r="36" fill="#ffffff"/>
+    <circle cx="264" cy="144" r="18" fill="#1e1b4b"/>
+    <circle cx="336" cy="144" r="18" fill="#1e1b4b"/>
+    <circle cx="271" cy="136" r="7" fill="#ffffff"/>
+    <circle cx="343" cy="136" r="7" fill="#ffffff"/>
+    <circle cx="259" cy="152" r="3" fill="#ffffff"/>
+    <circle cx="331" cy="152" r="3" fill="#ffffff"/>
+
+    <!-- Pico -->
+    <path d="M288 168 L312 168 L300 194 Z" fill="#fbbf24" stroke="#b45309" stroke-width="3" stroke-linejoin="round"/>
+
+    <!-- Patitas -->
+    <ellipse cx="268" cy="308" rx="22" ry="9" fill="#fbbf24" stroke="#b45309" stroke-width="3"/>
+    <ellipse cx="332" cy="308" rx="22" ry="9" fill="#fbbf24" stroke="#b45309" stroke-width="3"/>
+
+    <!-- Control de videojuegos -->
+    <rect x="218" y="228" width="164" height="58" rx="29" fill="url(#control)" stroke="#1e1b4b" stroke-width="5"/>
+    <circle cx="240" cy="266" r="25" fill="url(#control)" stroke="#1e1b4b" stroke-width="5"/>
+    <circle cx="360" cy="266" r="25" fill="url(#control)" stroke="#1e1b4b" stroke-width="5"/>
+    <rect x="222" y="232" width="156" height="50" rx="25" fill="url(#control)"/>
+    <rect x="254" y="237" width="11" height="32" rx="3" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="2"/>
+    <rect x="243.5" y="247.5" width="32" height="11" rx="3" fill="#e0e7ff" stroke="#1e1b4b" stroke-width="2"/>
+    <circle cx="340" cy="244" r="7" fill="#fbbf24" stroke="#1e1b4b" stroke-width="2"/>
+    <circle cx="354" cy="258" r="7" fill="#ef4444" stroke="#1e1b4b" stroke-width="2"/>
+    <circle cx="340" cy="272" r="7" fill="#22c55e" stroke="#1e1b4b" stroke-width="2"/>
+    <circle cx="326" cy="258" r="7" fill="#f472b6" stroke="#1e1b4b" stroke-width="2"/>
+    <rect x="284" y="256" width="13" height="5" rx="2.5" fill="#e0e7ff"/>
+    <rect x="303" y="256" width="13" height="5" rx="2.5" fill="#e0e7ff"/>
+
+    <!-- Manitos -->
+    <ellipse cx="224" cy="262" rx="16" ry="22" fill="#6d28d9" stroke="#3b0f8c" stroke-width="4"/>
+    <ellipse cx="376" cy="262" rx="16" ry="22" fill="#6d28d9" stroke="#3b0f8c" stroke-width="4"/>
+  </g>
+</svg>
